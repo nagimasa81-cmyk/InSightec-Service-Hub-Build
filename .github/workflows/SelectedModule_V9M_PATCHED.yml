@@ -47,7 +47,7 @@ on:
         description: "Include Complaint Service Hub in Service Hub (used only when Build target = service_hub)"
         required: true
         type: choice
-        default: include
+        default: exclude
         options:
           - include
           - exclude
