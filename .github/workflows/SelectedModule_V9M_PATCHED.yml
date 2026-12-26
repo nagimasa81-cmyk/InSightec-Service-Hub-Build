@@ -1,4 +1,4 @@
-name: Build selected module - V9M Latest Overlay Optional Complaint
+name: Build selected module - V9M ModuleLauncher
 
 on:
   workflow_dispatch:
@@ -35,6 +35,7 @@ on:
           - VIMeasure
           - Soni
           - reader
+          - ModuleLauncher
       include_sonication:
         description: "Include Sonication Analysis in Service Hub (used only when Build target = service_hub)"
         required: true
