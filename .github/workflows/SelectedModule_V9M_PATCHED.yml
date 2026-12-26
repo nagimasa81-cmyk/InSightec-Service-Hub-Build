@@ -47,7 +47,7 @@ on:
         description: "Include Complaint Service Hub in Service Hub (used only when Build target = service_hub)"
         required: true
         type: choice
-        default: exclude
+        default: include
         options:
           - include
           - exclude
@@ -55,7 +55,7 @@ on:
         description: "Guide and guided tour"
         required: true
         type: choice
-        default: without_guide
+        default: with_guide
         options:
           - with_guide
           - without_guide
